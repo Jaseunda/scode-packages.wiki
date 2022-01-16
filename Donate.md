@@ -6,4 +6,4 @@ Ways how you can donate to [SCode Project.](https://github.com/jaseunda/scode-st
 
 2.Paypal: https://www.paypal.me/jaseunda
 
-3.Buy me a coffe: https://buymeacoffe.com/jaseunda
+3.Buy me coffe: https://www.buymeacoffee.com/jaseunda
