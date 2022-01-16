@@ -1,6 +1,6 @@
 Consider donating, if you want to support SCode Studio, IDE and Creator Pocket development, encourage us to bring more features/packages and provide a more reliable and faster repository mirrors, etc.
 
-Ways how you can donate to [Scode Project.](https://github.com/jaseunda/scode-studio):
+Ways how you can donate to [SCode Project.](https://github.com/jaseunda/scode-studio):
 
 1.Ko-fi: https://ko-fi.com/jaseunda
 
