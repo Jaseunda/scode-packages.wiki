@@ -7,3 +7,5 @@ Ways how you can donate to [SCode Project](https://github.com/jaseunda/scode-stu
 2.Paypal: https://www.paypal.me/jaseunda
 
 3.Buy me coffe: https://www.buymeacoffee.com/jaseunda
+
+4.Ronin address: ronin:fb69c8d99018cc5fd2960278855a1c436d1feeb5
