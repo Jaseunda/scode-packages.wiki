@@ -1,4 +1,3 @@
-# Support Me
 
 Hello there! Thank you so much for considering to support my projects. As an individual developer, your contribution will help me to improve the quality of my projects, add new features, and provide a better user experience to the community. 
 
